@@ -10,7 +10,7 @@ Whenever I see a stat or a ranking, I can't help asking what's behind it. I brin
 **Menu Performance Analysis for 2027 Store Planning**: a 3-part analysis to help choose items for a new store menu.
 - Part 1: [Excel Menu Performance Analysis](https://github.com/joserodrigodiga/excel-menu-performance-analysis)
 - Part 2: [SQL Menu Questions](https://github.com/joserodrigodiga/sql-menu-questions)
-- Part 3: Data Studio dashboard (in progress)
+- Part 3: [Data Studio Menu Performance Dashboard](https://github.com/joserodrigodiga/data-studio-menu-performance-dashboard)
 
 **What I found:** S4 and S2 led the sandwiches, and RT5 sold about 202% more than the average of RT1 to RT4.
 
@@ -19,7 +19,6 @@ Whenever I see a stat or a ranking, I can't help asking what's behind it. I brin
 *Project data is scaled to protect the business owner's financial information.*
 
 ## Currently
-- Finishing Part 3: the Data Studio dashboard
 - Learning: [Python (NumPy, Pandas), Power BI]
 
 ## Skills
