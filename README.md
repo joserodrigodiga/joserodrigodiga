@@ -19,7 +19,7 @@ Whenever I see a stat or a ranking, I can't help asking what's behind it. I brin
 *Project data is scaled to protect the business owner's financial information.*
 
 ## Currently
-- Learning: [Python (NumPy, Pandas), Power BI]
+- Learning: Python (NumPy, Pandas), Power BI
 
 ## Skills
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat)
