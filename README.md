@@ -12,14 +12,14 @@ Whenever I see a stat or a ranking, I can't help asking what's behind it. I brin
 - Part 2: [SQL Menu Questions](https://github.com/joserodrigodiga/sql-menu-questions)
 - Part 3: [Data Studio Menu Performance Dashboard](https://github.com/joserodrigodiga/data-studio-menu-performance-dashboard)
 
-**What I found:** S4 and S2 led the sandwiches, and RT5 sold about 202% more than the average of RT1 to RT4.
+**What I found:** Cheese burger & fries and Cheese burger led the sandwiches, and Overload topper sold about 202% more than the average of solo toppers.
 
 **Analysis:** Excel (formulas, dashboards) · SQL (SQLite) · **Visualization:** Data Studio
 
 *Project data is scaled to protect the business owner's financial information.*
 
 ## Currently
-- Learning: Python (NumPy, Pandas), Power BI
+- Learning: Python (Pandas), Power BI
 
 ## Skills
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat)
